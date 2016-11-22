@@ -1,1 +1,1 @@
-Welcome to the hugojs wiki!
+This is the technical documentation for HugoJS. Use the links in the sidebar to navigate.
