@@ -1,4 +1,4 @@
-You can play your own Hugo games with the online interpreter by uploading your .hex game file to the Internet and pasting the file's public URL to http://textadventures.online/#link.
+You can play your own Hugo games with the online interpreter by uploading your .hex game file to the Internet and pasting the file's public URL to the form found at http://textadventures.online/?link.
 
 You can also host the entire interpreter on your own site:
 
