@@ -7,6 +7,7 @@ Individual options can also be set by passing them as GET parameters in the URL,
 
 |option|default|description|
 |------|-------|-----------|
+|allow_upload|true| If true, the player is prompted to upload their own .hex file to play if one isn't specified anywhere else.
 |autosave|true| If false, the autosave feature will be disabled. Any existing autosave file won't be deleted and will load again if the game is later started with the option set to `true`.
 |exit_url|false| The URL to where the browser is redirected when the game ends. If false, there is no redirection. Note that the value is set to `"../"` (parent directory) in the options object in the interpreter's default index.html file.
 |lock_options|false| If true, these options can't be overridden by supplying them in the URL, apart from `story` (see the `lock_story` option).
